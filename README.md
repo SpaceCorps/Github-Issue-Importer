@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is archived and no longer maintained. It is kept read-only for reference.
+
 # GitHub Issue Importer
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Github-Issue-Importer?color=blue&label=version)](https://github.com/SpaceCorps/Github-Issue-Importer/releases/latest)
